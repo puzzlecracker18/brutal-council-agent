@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Safe ~10% outer margin maintained (shapes inside 14..114) -->
+  <rect x="14" y="14" width="100" height="100" rx="20" fill="#14161A" stroke="#D9482B" stroke-width="4" />
+  <!-- 10-director decagonal outer ring -->
+  <polygon
+    points="64,26 86.3,33.3 100.1,52.3 100.1,75.7 86.3,94.7 64,102 41.7,94.7 27.9,75.7 27.9,52.3 41.7,33.3"
+    stroke="#F4F6FA"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+    opacity="0.88"
+  />
+  <!-- Orthogonal crosshairs & signal vermilion veto slash -->
+  <circle cx="64" cy="64" r="14" stroke="#9CA3AF" stroke-width="2.2" />
+  <line x1="40" y1="88" x2="88" y2="40" stroke="#E04826" stroke-width="6" stroke-linecap="round" />
+  <circle cx="64" cy="26" r="3.5" fill="#E04826" />
+  <circle cx="64" cy="102" r="3.5" fill="#F4F6FA" />
+</svg>

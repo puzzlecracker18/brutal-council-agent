@@ -1,0 +1,17 @@
+{
+  "name": "brutal-council",
+  "displayName": "Brutal Council",
+  "description": "10-director adversarial review agent and automated PR/UI/architecture/copy critique engine with hard orthogonal vetoes and calibration enforcement.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Rohit Sharma",
+    "url": "https://github.com/puzzlecracker18"
+  },
+  "repository": "https://github.com/puzzlecracker18/brutal-council-agent",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit this codebase diff with Brutal Council before committing",
+    "Stress-test these architecture options in FILTER mode and kill weak choices",
+    "Run a 6-month PREMORTEM on our launch plan and list P0 mitigations"
+  ]
+}
